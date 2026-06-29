@@ -1,0 +1,819 @@
+canonical_identifier: bkk:krp/KR3ei001/v1
+canonical_location: https://kanripo.org/bkk/KR3ei001/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 傅青主女科
+  identifiers:
+    krp: KR3ei001
+  tags:
+    kr-categories: KR3ei
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei001.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:39fdfdddf93d1f4f6a946030b799e2649b9ab1b592862853bd6ad03eb2a34dab'}
+  - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:17b8a90625337ed76b4af6378e30abdade76ba929e8168e3839312cfabf4ee5f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:90b2a84f3715d750b1c3a1f527cde232b6a42ad6fb7dd1985f2f3439d5375ba3'}
+  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:74b066caa520fcdd188599e95e2df3fad5792b2e213a2038760dfec21bdb5b29'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6.h1s1
+    span:
+    - body
+    - 0
+    - 16781
+  label: 上卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d2
+    span:
+    - body
+    - 2
+    - 590
+  label: 白帶下一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d3
+    span:
+    - body
+    - 590
+    - 1055
+  label: 青帶下二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d4
+    span:
+    - body
+    - 1055
+    - 1565
+  label: 黃帶下三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d5
+    span:
+    - body
+    - 1565
+    - 2030
+  label: 黑帶下四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d6
+    span:
+    - body
+    - 2030
+    - 2651
+  label: 赤帶下五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d7
+    span:
+    - body
+    - 2651
+    - 3157
+  label: 血崩昏暗六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d8
+    span:
+    - body
+    - 3157
+    - 3479
+  label: 年老血崩七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d9
+    span:
+    - body
+    - 3479
+    - 3817
+  label: 少婦血崩八
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d10
+    span:
+    - body
+    - 3817
+    - 4314
+  label: 交感血出九
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d11
+    span:
+    - body
+    - 4314
+    - 4604
+  label: 鬱結血崩十
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d12
+    span:
+    - body
+    - 4604
+    - 4950
+  label: 閃跌血崩十一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d13
+    span:
+    - body
+    - 4950
+    - 5484
+  label: 血海太熱血崩十二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d14
+    span:
+    - body
+    - 5484
+    - 6021
+  label: 鬼胎十三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d15
+    span:
+    - body
+    - 6021
+    - 6712
+  label: 室女鬼胎十四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d16
+    span:
+    - body
+    - 6712
+    - 7294
+  label: 調經經水先期十五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d17
+    span:
+    - body
+    - 7294
+    - 7300
+  label: 經水後期十六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d18
+    span:
+    - body
+    - 7300
+    - 7689
+  label: 經水先後無定期十七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d19
+    span:
+    - body
+    - 7689
+    - 8107
+  label: 經水數月一行十八
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d20
+    span:
+    - body
+    - 8107
+    - 8424
+  label: 年老經水復行十九
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d21
+    span:
+    - body
+    - 8424
+    - 8786
+  label: 經水忽來忽斷時疼時止二十
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d22
+    span:
+    - body
+    - 8786
+    - 9079
+  label: 經水未來腹先疼二十一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d23
+    span:
+    - body
+    - 9079
+    - 9342
+  label: 行經後少腹疼痛二十二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d24
+    span:
+    - body
+    - 9342
+    - 9774
+  label: 經前腹痛吐血二十三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d25
+    span:
+    - body
+    - 9774
+    - 10148
+  label: 經水將來臍下先疼痛二十四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d26
+    span:
+    - body
+    - 10148
+    - 10522
+  label: 經水過多二十五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d27
+    span:
+    - body
+    - 10522
+    - 10787
+  label: 經前洩水二十六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d28
+    span:
+    - body
+    - 10787
+    - 11417
+  label: 經前大便下血二十七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d29
+    span:
+    - body
+    - 11417
+    - 12052
+  label: 年未老經水斷二十八
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d30
+    span:
+    - body
+    - 12052
+    - 12502
+  label: 身瘦不孕二十九
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d31
+    span:
+    - body
+    - 12502
+    - 12980
+  label: 胸滿不思食不孕三十
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d32
+    span:
+    - body
+    - 12980
+    - 13367
+  label: 下部冰冷不受孕三十一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d33
+    span:
+    - body
+    - 13367
+    - 13784
+  label: 胸滿少食不孕三十二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d34
+    span:
+    - body
+    - 13784
+    - 14269
+  label: 少腹急迫不孕三十三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d35
+    span:
+    - body
+    - 14269
+    - 14732
+  label: 嫉妒不孕三十四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d36
+    span:
+    - body
+    - 14732
+    - 15263
+  label: 肥胖不孕三十五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d37
+    span:
+    - body
+    - 15263
+    - 15826
+  label: 骨蒸夜熱不孕三十六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d38
+    span:
+    - body
+    - 15826
+    - 16261
+  label: 腰酸腹脹不孕三十七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei001_jc_001-d6d39
+    span:
+    - body
+    - 16261
+    - 16781
+  label: 便澀腹脹足浮腫不孕三十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7.h1s1
+    span:
+    - body
+    - 0
+    - 16569
+  label: 下卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d2
+    span:
+    - body
+    - 2
+    - 620
+  label: 妊娠惡阻三十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d3
+    span:
+    - body
+    - 620
+    - 1158
+  label: 妊娠浮腫四十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d4
+    span:
+    - body
+    - 1158
+    - 1528
+  label: 妊娠少腹疼四十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d5
+    span:
+    - body
+    - 1528
+    - 1893
+  label: 妊娠口乾咽痛四十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d6
+    span:
+    - body
+    - 1893
+    - 2375
+  label: 妊娠吐瀉腹疼四十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d7
+    span:
+    - body
+    - 2375
+    - 2732
+  label: 妊娠子懸脅疼四十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d8
+    span:
+    - body
+    - 2732
+    - 3063
+  label: 妊娠跌損四十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d9
+    span:
+    - body
+    - 3063
+    - 3395
+  label: 妊娠小便下血病名胎漏四十六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d10
+    span:
+    - body
+    - 3395
+    - 3689
+  label: 妊娠子鳴四十七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d11
+    span:
+    - body
+    - 3689
+    - 4183
+  label: 妊娠腰腹疼渴汗燥狂四十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d12
+    span:
+    - body
+    - 4183
+    - 4509
+  label: 妊娠中惡四十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d13
+    span:
+    - body
+    - 4509
+    - 4945
+  label: 妊娠多怒墮胎五十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d14
+    span:
+    - body
+    - 4945
+    - 5387
+  label: 行房小產五十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d15
+    span:
+    - body
+    - 5387
+    - 5780
+  label: 跌閃小產五十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d16
+    span:
+    - body
+    - 5780
+    - 6212
+  label: 大便乾結小產五十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d17
+    span:
+    - body
+    - 6212
+    - 6517
+  label: 畏寒腹疼小產五十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d18
+    span:
+    - body
+    - 6517
+    - 6919
+  label: 大怒小產五十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d19
+    span:
+    - body
+    - 6919
+    - 7310
+  label: 血虛難產五十六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d20
+    span:
+    - body
+    - 7310
+    - 7902
+  label: 交骨不開難產五十七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d21
+    span:
+    - body
+    - 7902
+    - 8331
+  label: 腳手先下難產五十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d22
+    span:
+    - body
+    - 8331
+    - 8836
+  label: 氣逆難產五十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d23
+    span:
+    - body
+    - 8836
+    - 9127
+  label: 子死產門難產六十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d24
+    span:
+    - body
+    - 9127
+    - 9631
+  label: 子死腹中難產六十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d25
+    span:
+    - body
+    - 9631
+    - 10464
+  label: 正產胞衣不下六十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d26
+    span:
+    - body
+    - 10464
+    - 10891
+  label: 正產氣虛血暈六十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d27
+    span:
+    - body
+    - 10891
+    - 11245
+  label: 正產血暈不語六十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d28
+    span:
+    - body
+    - 11245
+    - 11700
+  label: 正產敗血攻心暈狂六十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d29
+    span:
+    - body
+    - 11700
+    - 12119
+  label: 正產腸下六十六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d30
+    span:
+    - body
+    - 12119
+    - 12676
+  label: 產後少腹疼六十七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d31
+    span:
+    - body
+    - 12676
+    - 13186
+  label: 產後氣喘六十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d32
+    span:
+    - body
+    - 13186
+    - 13494
+  label: 產後惡寒身顫六十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d33
+    span:
+    - body
+    - 13494
+    - 13892
+  label: 產後惡心嘔吐七十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d34
+    span:
+    - body
+    - 13892
+    - 14346
+  label: 產後血崩七十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d35
+    span:
+    - body
+    - 14346
+    - 14741
+  label: 產後手傷胞胎淋漓不止七十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d36
+    span:
+    - body
+    - 14741
+    - 15207
+  label: 產後四肢浮腫七十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d37
+    span:
+    - body
+    - 15207
+    - 15518
+  label: 產後肉線出七十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d38
+    span:
+    - body
+    - 15518
+    - 15908
+  label: 產後肝痿七十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d39
+    span:
+    - body
+    - 15908
+    - 16261
+  label: 產後氣血兩虛乳汁不下七十六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei001_jc_003-d7d40
+    span:
+    - body
+    - 16261
+    - 16569
+  label: 產後鬱結乳汁不通七十七
+  type: section
+  level: 2
+hash: sha256:38055af0a2939a266c899f0941b721f561f0797a3788c6dfbe95a924eaec4bce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
