@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:39fdfdddf93d1f4f6a946030b799e2649b9ab1b592862853bd6ad03eb2a34dab'}
-  - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:17b8a90625337ed76b4af6378e30abdade76ba929e8168e3839312cfabf4ee5f'}
+  - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:af6d055ed2ca42bb83433607d9c31cc598539865cd8993b2be5e84326ed4e814'}
+  - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:b63db5cce70feaf18ff4aa9ffe4a81ed9d76d727a33442613d42a2c3d016a6a5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:90b2a84f3715d750b1c3a1f527cde232b6a42ad6fb7dd1985f2f3439d5375ba3'}
-  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:74b066caa520fcdd188599e95e2df3fad5792b2e213a2038760dfec21bdb5b29'}
+  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:1b47a862ac999e599943296848c059b7a4a7d2700ca604207b2b385ce479414c'}
+  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:42fbeeff08ec44b57efe0820ae1825dc952e69ed93bc812c3aa1dbeeb64552ca'}
 table_of_contents:
 - ref:
     seq: 1
@@ -813,7 +813,4 @@ table_of_contents:
   label: 產後鬱結乳汁不通七十七
   type: section
   level: 2
-hash: sha256:38055af0a2939a266c899f0941b721f561f0797a3788c6dfbe95a924eaec4bce
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6ce6702444ffe8d5ec6fc8fd22846884ddef01ea2f6f76e503edb9cdd0f46f81
