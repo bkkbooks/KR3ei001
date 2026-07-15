@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei001/v1
 canonical_location: https://kanripo.org/bkk/KR3ei001/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 傅青主女科
   identifiers:
@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:af6d055ed2ca42bb83433607d9c31cc598539865cd8993b2be5e84326ed4e814'}
-  - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:b63db5cce70feaf18ff4aa9ffe4a81ed9d76d727a33442613d42a2c3d016a6a5'}
+  - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:6200a0bdc6e8369106363827f12ad0a7e5022a0a3352e8f9ddc62052818214fd'}
+  - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:889f17c9031008b95881924259e8bab03037b6558bcb46a99d94453eebdc3fa0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:1b47a862ac999e599943296848c059b7a4a7d2700ca604207b2b385ce479414c'}
-  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:42fbeeff08ec44b57efe0820ae1825dc952e69ed93bc812c3aa1dbeeb64552ca'}
+  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:042130a1e5d4fea1c4059ca4e6acec56df07f3a4dc96f0da2153e9e43f078104'}
+  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:ae089f7ee27e16a053aab12525733d4a9314d377a40cc70657d967b572fd5ab2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -813,4 +813,7 @@ table_of_contents:
   label: 產後鬱結乳汁不通七十七
   type: section
   level: 2
-hash: sha256:6ce6702444ffe8d5ec6fc8fd22846884ddef01ea2f6f76e503edb9cdd0f46f81
+hash: sha256:f0b94757df9526c4abe062620b991dd91aaf0d6e3840261cc5371054d7599341
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
