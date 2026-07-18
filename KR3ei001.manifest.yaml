@@ -20,8 +20,8 @@ assets:
   - {seq: 1, filename: KR3ei001_001.yaml, hash: 'sha256:6200a0bdc6e8369106363827f12ad0a7e5022a0a3352e8f9ddc62052818214fd'}
   - {seq: 3, filename: KR3ei001_003.yaml, hash: 'sha256:889f17c9031008b95881924259e8bab03037b6558bcb46a99d94453eebdc3fa0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:042130a1e5d4fea1c4059ca4e6acec56df07f3a4dc96f0da2153e9e43f078104'}
-  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:ae089f7ee27e16a053aab12525733d4a9314d377a40cc70657d967b572fd5ab2'}
+  - {seq: 1, role: markers, filename: assets/KR3ei001_001.markers.yaml, hash: 'sha256:cdbe05278116fa16fb9f88d09d409c30faebcd7777f1bb60c764b282476d0255'}
+  - {seq: 3, role: markers, filename: assets/KR3ei001_003.markers.yaml, hash: 'sha256:9e5f1e7e9d9c6c00ee4a71090e48920980411b99268f895c2a41bebfac60e495'}
 table_of_contents:
 - ref:
     seq: 1
@@ -813,7 +813,7 @@ table_of_contents:
   label: 產後鬱結乳汁不通七十七
   type: section
   level: 2
-hash: sha256:f0b94757df9526c4abe062620b991dd91aaf0d6e3840261cc5371054d7599341
+hash: sha256:6b3d69f763f6c46eb924675dbe3a0e22fb3b8aaa5f859f7990401ebbca4158b9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
